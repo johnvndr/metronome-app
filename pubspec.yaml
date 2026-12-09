@@ -1,0 +1,38 @@
+name: metronome_app
+description: A professional metronome app with practice tracker and tuner.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_soloud: ^2.0.0
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  sqflite: ^2.3.2
+  sqflite_common_ffi: ^2.3.3
+  intl: ^0.19.0
+  flutter_blue_plus: ^1.31.0
+  in_app_purchase: ^3.1.13
+  audio_session: ^0.1.18
+  wakelock_plus: ^1.2.1
+  google_fonts: ^6.1.0
+  fl_chart: ^0.66.2
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/
